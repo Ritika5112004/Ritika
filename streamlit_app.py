@@ -1,6 +1,11 @@
 import streamlit as st
 from google import genai
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # Streamlit UI
 st.title("AI-Powered Career Path Generator")
 
